@@ -1,0 +1,3 @@
+Checked 11117 graphs with exact arithmetic.
+Graphs whose certificate bound equals 10/9: ['GCOf?w', 'GCOf?{']
+Both attaining graphs: tour = 10, metric subtour LP = 9.
